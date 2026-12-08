@@ -107,6 +107,9 @@ data/
         ├── oni_gain_by_window.png
         └── lag_correlation.png         # from the lag-correlation snippet
 
+```
+
+
 ### Results
 Test-set results (2018–2025, 96 months), averaged over 3 seeds.
 
@@ -122,3 +125,4 @@ Monthly totals and a single 44 km window at one site; other valleys or the 800 m
 PRISM Climate Group, Oregon State University. 4 km daily precipitation. https://prism.oregonstate.edu
 
 NOAA Climate Prediction Center. Oceanic Niño Index (ONI), version 6. https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/oni/v6/index.php
+
